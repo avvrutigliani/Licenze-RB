@@ -1,0 +1,167 @@
+{
+ "manifesto": {
+  "versione": "9.1.0",
+  "file": "Installa_Generazione da RB v.9.1.0.exe",
+  "byte": 95998898,
+  "sha256": "bfd71abd3c5f5eb70ed0fb6bd6c6bdb5dbdc1de2108ad4c9d311b0676f4ddc41",
+  "pacchetti": [
+   {
+    "nome": "GenerazioneRB_9.1.0.001.txt",
+    "byte": 3145728,
+    "sha256": "a7da164426e078644a4d24a0c4d4cd5d122fb82e2dabb69cb5825645d11b5b00"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.002.txt",
+    "byte": 3145728,
+    "sha256": "5e01fa23f01ef2307ef575530fc98d25079a73b15a807cb0726b660b302569a9"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.003.txt",
+    "byte": 3145728,
+    "sha256": "4d685769185b73325c4e6f269b0a9894e3909b1d6cea7683a038decf83c5141f"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.004.txt",
+    "byte": 3145728,
+    "sha256": "2b760b8ab082b92d42d93ad36aa91f770fead250d03ce5bfc4302b65b0939910"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.005.txt",
+    "byte": 3145728,
+    "sha256": "c1a5cda7c200eb9c27b91f2bdc2bfd6759c51beee8dc2b2ba247b92dd85152c1"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.006.txt",
+    "byte": 3145728,
+    "sha256": "a764d8edb5deb21a5eb7feb3ca28d1a24f47c3cd9878ddba4d28c0dfc085f090"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.007.txt",
+    "byte": 3145728,
+    "sha256": "cf54eae5ce25417e392727860db2073991a44bbc953d5d26730358c459d0bee9"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.008.txt",
+    "byte": 3145728,
+    "sha256": "fad9ca770388d89319b62ecbf0fc9c9eb5f63f97fba76b68efc7a0b8d7852d91"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.009.txt",
+    "byte": 3145728,
+    "sha256": "42270a710c03c9a9c2e07e272c3d990e77193d2ab585764b50b0d7b0d23a0e56"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.010.txt",
+    "byte": 3145728,
+    "sha256": "88618054897f2f3d9618d22e016a0d52d7a635ce20b57d37d6f55f34fb6b8c2e"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.011.txt",
+    "byte": 3145728,
+    "sha256": "bcbf6d3c3466d58b3da36cf343b01911a19c5c7fb500acd70d7a4d7cdd998fb2"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.012.txt",
+    "byte": 3145728,
+    "sha256": "61d9c69b0783a898cc934bb53112bc9c898618233ae1400344757a299abe4457"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.013.txt",
+    "byte": 3145728,
+    "sha256": "c7a84cb08aef32c7da2238c20779b42474678ea453c67f6fcc52349a70442dbf"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.014.txt",
+    "byte": 3145728,
+    "sha256": "cf4fb17686918469205cdafe0c14b32d574b75d73046079245c1baa28bb240ec"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.015.txt",
+    "byte": 3145728,
+    "sha256": "fab24a53d5a92e5f1423927fb9de84bca834dd45cb254acd9857709ab99808e4"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.016.txt",
+    "byte": 3145728,
+    "sha256": "e927b7b74dd87d5738412402e7f40df773f6e68cc1d0f516ceafb91a50ca2793"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.017.txt",
+    "byte": 3145728,
+    "sha256": "ac41908c84f63e00e15747e48f89c32f0058fadd788689ae0714af680d293db8"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.018.txt",
+    "byte": 3145728,
+    "sha256": "fd553c7ffab4da4e67fe08d185c402135647902d3563c066bd80c8c922bfd1b0"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.019.txt",
+    "byte": 3145728,
+    "sha256": "6b48fa5deacae8eb98f40cd4b9059b8e1e5063e1636da2da3ba8257b8d3b8b59"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.020.txt",
+    "byte": 3145728,
+    "sha256": "ba9dafc9531f25c54666ebbf73f5ee34a7dbf370a744345c2a25262a8353ff5e"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.021.txt",
+    "byte": 3145728,
+    "sha256": "26f8ef45a4a46875f38a63d4270029a3bcfb355fab50a79c72c06468521e0761"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.022.txt",
+    "byte": 3145728,
+    "sha256": "cfb030b3a040e29715260ccb6f80a8affa14c634812b8167d371ad192c796553"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.023.txt",
+    "byte": 3145728,
+    "sha256": "ed6cc6e4e6ce893e1e621166ccb574ef24ff8152dd7d5e6ba7ac616b5c5316f8"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.024.txt",
+    "byte": 3145728,
+    "sha256": "373f1cf7ea4ec1923a12bfb8ce4a6c57780932b3021ee7f0f6e1f9a973ca473b"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.025.txt",
+    "byte": 3145728,
+    "sha256": "e0b2a8332f9fb3e8e1a647eb4330d86b9e993fb702199b14f1332c92bc1d13f0"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.026.txt",
+    "byte": 3145728,
+    "sha256": "bec997d7a3ada005f491edcbd2327ad10997f447f4511c808f5c9e6671975157"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.027.txt",
+    "byte": 3145728,
+    "sha256": "1d6875ef641a677c22d74eb89a6f32f6ddc6e8f2352fc5f19d9e23ef5c2f1841"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.028.txt",
+    "byte": 3145728,
+    "sha256": "1a8a9c963c02e3db6d0b97f345fba2ca227b82060545e54f64d77eaf140a8227"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.029.txt",
+    "byte": 3145728,
+    "sha256": "cfaa1f6dd5c5011eba74d0c35d39f8f01ea1c47c5c36f9267fdf2e1ee3bebb05"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.030.txt",
+    "byte": 3145728,
+    "sha256": "6ddcb3a0e23e9783a1f07ac1ff65e34abbad412b9f78a47d88c6f71a3b0b1b49"
+   },
+   {
+    "nome": "GenerazioneRB_9.1.0.031.txt",
+    "byte": 1627058,
+    "sha256": "fb9e435cb8624d1377580872e87fd3c9555fad0c03735a196abeecd9a80e4009"
+   }
+  ],
+  "data": "13/12/2026 18:23"
+ },
+ "firma": "tZ+oB6fyyV9LuRc4+79UJvsuxU8Cuke4NI90UbfBX2bAYqRYD2oPDcj/PM5dRVTBP6GnfpZaq77ECpVVGm8IAA=="
+}
