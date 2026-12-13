@@ -1,0 +1,2 @@
+Versione ponte per i programmi che cercano gli aggiornamenti nel ramo principale.
+Gli aggiornamenti successivi sono nel ramo 'aggiornamenti'. Non modificare.
