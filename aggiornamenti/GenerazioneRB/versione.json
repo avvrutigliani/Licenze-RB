@@ -1,0 +1,72 @@
+{
+ "manifesto": {
+  "versione": "9.3.4",
+  "file": "Installa_Generazione da RB v.9.3.4.exe",
+  "byte": 36053242,
+  "sha256": "b0e26995f9100aa0210f87c00b26cd47a1477fbba988d33ffe5953f6f10d5c93",
+  "pacchetti": [
+   {
+    "nome": "GenerazioneRB_9.3.4.001.txt",
+    "byte": 3145728,
+    "sha256": "de191a02eedb0b817a25709f64372172fe47ce80765a45e373eb625a8f57bdad"
+   },
+   {
+    "nome": "GenerazioneRB_9.3.4.002.txt",
+    "byte": 3145728,
+    "sha256": "db4a23dac1a48d6fc9552a385d984e883934e2c9a70a987fea76c018050f473e"
+   },
+   {
+    "nome": "GenerazioneRB_9.3.4.003.txt",
+    "byte": 3145728,
+    "sha256": "63da084fb6aa42b9b644c343ad2b85e45c3858975b30369eb9f57ada6b3299fa"
+   },
+   {
+    "nome": "GenerazioneRB_9.3.4.004.txt",
+    "byte": 3145728,
+    "sha256": "842ba1bac255d099e1c6f518db9785c1e168cd0fce958a43daf4902bb7140c2f"
+   },
+   {
+    "nome": "GenerazioneRB_9.3.4.005.txt",
+    "byte": 3145728,
+    "sha256": "efc9f9ab716ba4fbe30f8da71f2adbfd3ef3d1c4b36c82e378c752fcf354abea"
+   },
+   {
+    "nome": "GenerazioneRB_9.3.4.006.txt",
+    "byte": 3145728,
+    "sha256": "ed01902d2edfc6c67f16a87e9f54f36bd57dff2a2a97547d94deefd6bc4752c9"
+   },
+   {
+    "nome": "GenerazioneRB_9.3.4.007.txt",
+    "byte": 3145728,
+    "sha256": "085956a0aff9f71e5e49a221312779484c637ad2cced812ae20eeeb505bb9162"
+   },
+   {
+    "nome": "GenerazioneRB_9.3.4.008.txt",
+    "byte": 3145728,
+    "sha256": "beef6f63afcaf5e7edcebf0733145d3eb53d045264650ca26a99f1c60f3163d7"
+   },
+   {
+    "nome": "GenerazioneRB_9.3.4.009.txt",
+    "byte": 3145728,
+    "sha256": "08e48ed77eae9c484e3d6fa16b274ef9e5a5529528afdda145c8c979f31c1375"
+   },
+   {
+    "nome": "GenerazioneRB_9.3.4.010.txt",
+    "byte": 3145728,
+    "sha256": "7e4b7348d1ada81dfed69288cfd777b51b072683d5199df3628d3874aeb78bf2"
+   },
+   {
+    "nome": "GenerazioneRB_9.3.4.011.txt",
+    "byte": 3145728,
+    "sha256": "ed86ac3298262276ac37e63adcb38824a17923f27ce7234dae6913b7255c7287"
+   },
+   {
+    "nome": "GenerazioneRB_9.3.4.012.txt",
+    "byte": 1450234,
+    "sha256": "19f4de6037fc3699eca8a540105cf4471b2288a7267b2c7f0f18e59b32dfa4bc"
+   }
+  ],
+  "data": "30/12/2026 13:05"
+ },
+ "firma": "M5hlTOUZ2f3+MFEDbNAhEZB4SzgkYea7cUsZg/6T/G8x+AoXE+R0yBvERwjZIWBC6oPerkwPjQqgKY05KeJfAQ=="
+}
